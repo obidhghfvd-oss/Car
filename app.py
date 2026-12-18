@@ -10,7 +10,7 @@ st.title('🚗 عداد السيارات الذكي')
 st.caption('تصميم عبيد الحربي')
 
 class Counter:
-    def init(self):
+    def --init--(self):
         self.lock = threading.Lock()
         self.model = YOLO('yolo11n.pt')
         self.line = 50
