@@ -1,0 +1,6 @@
+streamlit>=1.37.0
+streamlit-webrtc
+ultralytics
+opencv-python-headless
+av
+numpy
